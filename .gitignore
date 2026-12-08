@@ -1,0 +1,30 @@
+# Compiled files
+*.exe
+*.out
+*.o
+*.obj
+*.a
+*.so
+*.dll
+
+# Build directories
+build/
+bin/
+Debug/
+Release/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.code-workspace
+*.swp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# C++ cache
+*.d
+*.gcda
+*.gcno
+*.gch
